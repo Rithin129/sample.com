@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Multilingual Voice Calculator</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Voice Calculator</h1>
+      <label class="lang-picker">
+        <span>Language</span>
+        <select id="langSelect"></select>
+      </label>
+    </header>
+
+    <div class="calculator">
+      <div class="display">
+        <div id="transcript" class="transcript" aria-live="polite"></div>
+        <div id="expression" class="expression"></div>
+        <div id="result" class="result">0</div>
+      </div>
+
+      <div class="controls">
+        <button id="micBtn" class="mic-btn" type="button" title="Hold to speak a calculation">
+          <span id="micIcon">🎤</span>
+          <span id="micLabel">Speak</span>
+        </button>
+        <button id="clearBtn" class="clear-btn" type="button">Clear</button>
+      </div>
+
+      <div class="keypad" id="keypad">
+        <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button><button data-key="/">÷</button>
+        <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button><button data-key="*">×</button>
+        <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button><button data-key="-">−</button>
+        <button data-key="0">0</button><button data-key=".">.</button><button data-key="=" class="equals">=</button><button data-key="+">+</button>
+      </div>
+
+      <div class="hint" id="hint"></div>
+    </div>
+
+    <section class="history">
+      <h2>History</h2>
+      <ul id="historyList"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
